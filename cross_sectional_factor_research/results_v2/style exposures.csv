@@ -1,6 +1,0 @@
-portfolio,size_exposure,value_zscore,momentum_zscore,beta_exposure
-LightGBM_all_features,1.0916,-0.595,0.3431,0.6763
-Momentum_only,-0.2944,-0.7005,2.6236,0.1368
-Momentum_plus_Value,0.2541,1.6899,1.6241,0.1114
-Size_only_small_cap,2.759,0.5893,-0.263,0.2892
-Value_only,0.7027,2.6103,-0.7502,-0.0791
