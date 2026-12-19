@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Data and secrets
+data/
+*.parquet
+*.json
+!config.example.json
+.env
+*.key
+
+# Notebook checkpoints / temporary files
+.DS_Store
+Thumbs.db
+
+# keep small result tables and figures
+!results_v2/*.csv
+!results_v2/*.png
