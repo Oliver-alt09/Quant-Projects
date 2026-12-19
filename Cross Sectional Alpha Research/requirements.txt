@@ -1,0 +1,15 @@
+numpy
+pandas>=2.2
+scipy
+matplotlib
+statsmodels
+scikit-learn
+lightgbm
+yfinance
+requests
+pyarrow
+tqdm
+lxml
+jupyter
+pytest
+nbclient
