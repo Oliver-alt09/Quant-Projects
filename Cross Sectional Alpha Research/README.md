@@ -132,11 +132,13 @@ A negative or inconclusive empirical result is still a useful research outcome w
 
 ```text
 cross_sectional_factor_research/
-├── notebooks/                 # 01_price_data ... 08_wls_risk_attribution, run in order
+├── data/processed
+├── notebooks/                 # price data ... wls risk attribution, run in order
 ├── src/factor_lib.py          # shared research functions
 ├── tests/                     # unit tests and synthetic smoke tests
 ├── results_v2/                # result summaries; generated outputs
 ├── README.md
+├── LICENSE.txt
 ├── CONCLUSION.md
 └── requirements.txt
 ```
