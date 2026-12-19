@@ -1,4 +1,4 @@
-# Cross-Sectional Aplha Research & Portfolio Construction
+# Cross-Sectional Alpha Research & Portfolio Construction
 
 A reproducible quantitative research pipeline examining cross-sectional momentum and value, point-in-time SEC fundamentals, portfolio construction, transaction costs, Fama–MacBeth regressions, and walk-forward LightGBM ranking.
 
