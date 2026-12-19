@@ -1,0 +1,9 @@
+method,factor,months,mean_monthly,annualized_return,annualized_volatility,sharpe,nw_t,nw_p
+OLS,size_exposure,179,0.00251,0.03014,0.02173,1.38698,6.92732,0.0
+OLS,value_zscore,179,-0.00037,-0.00439,0.03257,-0.13479,-0.46,0.64552
+OLS,momentum_zscore,179,0.00094,0.01122,0.03931,0.28543,1.14224,0.25336
+OLS,beta_exposure,179,0.00134,0.0161,0.05199,0.30976,1.18007,0.23797
+WLS_sqrt_market_cap,size_exposure,179,0.00116,0.01388,0.02471,0.56154,2.33222,0.01969
+WLS_sqrt_market_cap,value_zscore,179,-0.00067,-0.0081,0.03528,-0.22947,-0.72956,0.46566
+WLS_sqrt_market_cap,momentum_zscore,179,0.00121,0.01451,0.04121,0.35205,1.34311,0.17924
+WLS_sqrt_market_cap,beta_exposure,179,0.00174,0.02088,0.05197,0.40167,1.45441,0.14583

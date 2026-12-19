@@ -1,0 +1,9 @@
+model,gross annualized %,gross sharpe,newey_west,mean oneway turnover,net annualized 50bps %
+Momentum-only sort,-0.498,-0.034,-0.118,0.514,-6.339
+Value-only sort,-3.339,-0.236,-0.689,0.159,-5.52
+Equal-weight Momentum + Value sort,-0.75,-0.072,-0.206,0.443,-5.972
+Size-only sort,11.719,1.248,4.4,0.149,9.799
+LightGBM all four features,11.045,1.152,3.581,0.686,2.999
+LightGBM momentum + value,4.466,0.61,1.718,1.106,-8.716
+LightGBM size + beta,9.873,1.201,4.344,0.741,1.048
+LightGBM without size,5.228,0.567,1.803,0.892,-5.241

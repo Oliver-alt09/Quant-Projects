@@ -1,0 +1,5 @@
+feature,mean_gain_importance_share
+log_market_cap,0.2803
+momentum_zscore,0.2625
+value_zscore,0.2313
+market_beta,0.226
